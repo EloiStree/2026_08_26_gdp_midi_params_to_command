@@ -1,3 +1,13 @@
+Add to git godot project:  
+```
+git submodule add https://github.com/EloiStree/2026_08_26_gdp_midi_params_to_command.git addons/2026_08_26_gdp_midi_params_to_command
+```
+
+Add to godot project:  
+```
+git clone https://github.com/EloiStree/2026_08_26_gdp_midi_params_to_command.git addons/2026_08_26_gdp_midi_params_to_command
+```
+
 # 2026_08_26_gdp_midi_params_to_command
 
 A dedicated package containing tools to parse MIDI input parameters into actions.
